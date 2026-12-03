@@ -16,7 +16,7 @@ observability = [
 
 [dependency-groups]
 dev = [
-  "pytest", "pytest-asyncio", "httpx", "ruff", "mypy==1.17.1",
+  "pytest", "pytest-asyncio", "httpx", "ruff", "mypy==2.4.1",
   "pytest-cov", "bandit", "pip-audit", "pre-commit", "asgi-lifespan",
 ]
 
